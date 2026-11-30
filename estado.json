@@ -1,10 +1,10 @@
 {
   "estado": 2,
   "aberto": true,
-  "soma": 13,
+  "soma": 12,
   "altistas": 20,
-  "neutros": 12,
-  "baixistas": 7,
+  "neutros": 11,
+  "baixistas": 8,
   "total": 39,
   "fechados": 6,
   "tv_somados": 19,
@@ -38,7 +38,6 @@
     "IBEX 35 Futuros",
     "Ouro",
     "DAX",
-    "BBDC4",
     "ABEV3",
     "CXSE3",
     "DI Jan/27",
@@ -51,10 +50,11 @@
     "Prata",
     "DXY (dolar)",
     "Nikkei 225",
+    "BBDC4",
     "PETR3",
     "PETR4",
     "UBS"
   ],
-  "atualizado": "2026-11-30T16:21:12.747Z",
+  "atualizado": "2026-11-30T16:22:12.406Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 19 | TV fechados fora: 2 | TV ja na carteira: 12."
 }
