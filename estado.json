@@ -7,9 +7,9 @@
   "baixistas": 8,
   "total": 37,
   "fechados": 8,
-  "tv_somados": 16,
+  "tv_somados": 17,
   "tv_fechados": 4,
-  "tv_duplicados": 13,
+  "tv_duplicados": 12,
   "lista_altistas": [
     "KOSPI 200 Futuros",
     "Petróleo WTI",
@@ -37,8 +37,8 @@
   "lista_neutros": [
     "FTSE 100",
     "Dow Jones Futuros",
-    "DAX Futuros",
     "IBEX 35 Futuros",
+    "DAX",
     "ABEV3",
     "VALE3",
     "DI Jan/27"
@@ -53,6 +53,6 @@
     "PETR4",
     "CXSE3"
   ],
-  "atualizado": "2026-11-30T14:38:12.514Z",
-  "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 16 | TV fechados fora: 4 | TV ja na carteira: 13."
+  "atualizado": "2026-11-30T14:39:12.500Z",
+  "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 17 | TV fechados fora: 4 | TV ja na carteira: 12."
 }
