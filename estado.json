@@ -35,8 +35,8 @@
     "Ouro",
     "Ibovespa",
     "DXY (dolar)",
-    "BBDC4",
     "BOVA11",
+    "ABEV3",
     "CXSE3",
     "IFNC",
     "DI Jan/27",
@@ -48,8 +48,8 @@
     "Mini Ibovespa Futuros",
     "WEGE3",
     "ITUB4",
-    "ABEV3"
+    "BBDC4"
   ],
-  "atualizado": "2026-12-01T14:07:12.869Z",
+  "atualizado": "2026-12-01T14:08:12.679Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 17 | TV fechados fora: 6 | TV ja na carteira: 10."
 }
