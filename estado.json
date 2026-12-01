@@ -1,35 +1,34 @@
 {
   "estado": 2,
   "aberto": true,
-  "soma": 5,
-  "altistas": 6,
-  "neutros": 7,
+  "soma": 6,
+  "altistas": 7,
+  "neutros": 5,
   "baixistas": 1,
-  "total": 14,
-  "fechados": 36,
+  "total": 13,
+  "fechados": 37,
   "tv_somados": 0,
-  "tv_fechados": 25,
-  "tv_duplicados": 8,
+  "tv_fechados": 26,
+  "tv_duplicados": 7,
   "lista_altistas": [
     "KOSPI 200 Futuros",
     "Nikkei 225 Futuros",
     "Topix 100",
     "TOPIX Futuros",
     "S&P/ASX 200 Futuros",
+    "Nasdaq 100 Futuros",
     "S&P 500 VIX Futuros"
   ],
   "lista_neutros": [
     "Prata",
-    "Nasdaq 100 Futuros",
     "S&P 500 Futuros",
     "Dow Jones Futuros",
     "Ouro",
-    "DAX Futuros",
     "Petróleo WTI"
   ],
   "lista_baixistas": [
     "DXY (dolar)"
   ],
-  "atualizado": "2026-12-01T00:03:12.706Z",
-  "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 0 | TV fechados fora: 25 | TV ja na carteira: 8."
+  "atualizado": "2026-12-01T00:04:12.545Z",
+  "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 0 | TV fechados fora: 26 | TV ja na carteira: 7."
 }
