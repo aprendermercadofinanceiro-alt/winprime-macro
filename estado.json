@@ -34,8 +34,8 @@
     "Dow Jones Futuros",
     "Ouro",
     "Ibovespa",
-    "Mini Ibovespa Futuros",
     "DXY (dolar)",
+    "BBDC4",
     "BOVA11",
     "CXSE3",
     "IFNC",
@@ -45,11 +45,11 @@
     "DI Jan/33"
   ],
   "lista_baixistas": [
+    "Mini Ibovespa Futuros",
     "WEGE3",
     "ITUB4",
-    "BBDC4",
     "ABEV3"
   ],
-  "atualizado": "2026-12-01T14:06:12.453Z",
+  "atualizado": "2026-12-01T14:07:12.869Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 17 | TV fechados fora: 6 | TV ja na carteira: 10."
 }
