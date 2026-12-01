@@ -1,9 +1,9 @@
 {
   "estado": 2,
   "aberto": true,
-  "soma": 5,
-  "altistas": 15,
-  "neutros": 11,
+  "soma": 6,
+  "altistas": 16,
+  "neutros": 10,
   "baixistas": 10,
   "total": 36,
   "fechados": 8,
@@ -20,6 +20,7 @@
     "FTSE 100",
     "Nasdaq 100 Futuros",
     "S&P 500 Futuros",
+    "Euro Stoxx 50 Futuros",
     "S&P 500 VIX Futuros",
     "DAX",
     "Nikkei 225",
@@ -28,7 +29,6 @@
     "VALE3"
   ],
   "lista_neutros": [
-    "Euro Stoxx 50 Futuros",
     "Dow Jones Futuros",
     "IBEX 35 Futuros",
     "Hang Seng Futuros",
@@ -52,6 +52,6 @@
     "CXSE3",
     "IFNC"
   ],
-  "atualizado": "2026-12-01T14:45:58.442Z",
+  "atualizado": "2026-12-01T14:47:12.392Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 17 | TV fechados fora: 4 | TV ja na carteira: 12."
 }
