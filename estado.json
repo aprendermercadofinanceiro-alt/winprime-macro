@@ -1,10 +1,10 @@
 {
   "estado": 2,
   "aberto": true,
-  "soma": 13,
-  "altistas": 17,
+  "soma": 11,
+  "altistas": 16,
   "neutros": 13,
-  "baixistas": 4,
+  "baixistas": 5,
   "total": 34,
   "fechados": 13,
   "tv_somados": 16,
@@ -24,7 +24,6 @@
     "Hang Seng Futuros",
     "S&P 500 VIX Futuros",
     "Nikkei 225",
-    "WEGE3",
     "ITUB4",
     "BOVA11",
     "VALE3"
@@ -45,11 +44,12 @@
     "DI Jan/33"
   ],
   "lista_baixistas": [
+    "WEGE3",
     "BBAS3",
     "PETR3",
     "PETR4",
     "ABEV3"
   ],
-  "atualizado": "2026-12-01T13:18:12.542Z",
+  "atualizado": "2026-12-01T13:19:12.400Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 16 | TV fechados fora: 6 | TV ja na carteira: 11."
 }
