@@ -1,9 +1,9 @@
 {
   "estado": 1,
   "aberto": true,
-  "soma": 1,
-  "altistas": 16,
-  "neutros": 5,
+  "soma": 0,
+  "altistas": 15,
+  "neutros": 6,
   "baixistas": 15,
   "total": 36,
   "fechados": 10,
@@ -24,7 +24,6 @@
     "Nikkei 225",
     "BBAS3",
     "PETR3",
-    "PETR4",
     "JP Morgan",
     "UBS"
   ],
@@ -33,6 +32,7 @@
     "DAX Futuros",
     "Hang Seng Futuros",
     "DXY (dolar)",
+    "PETR4",
     "DI Jan/27"
   ],
   "lista_baixistas": [
@@ -52,6 +52,6 @@
     "DI Jan/31",
     "DI Jan/33"
   ],
-  "atualizado": "2026-12-01T17:53:12.669Z",
+  "atualizado": "2026-12-01T17:54:12.519Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 18 | TV fechados fora: 4 | TV ja na carteira: 11."
 }
