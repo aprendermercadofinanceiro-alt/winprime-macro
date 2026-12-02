@@ -13,14 +13,14 @@
   "lista_altistas": [
     "Prata",
     "KOSPI 200 Futuros",
+    "Petróleo WTI",
+    "Petróleo Brent",
     "Ouro",
-    "Morgan Stanley",
     "S&P/ASX 200 Futuros",
     "IBEX 35 Futuros",
     "Euro Stoxx 50 Futuros",
-    "Petróleo WTI",
     "FTSE 100",
-    "Petróleo Brent",
+    "Morgan Stanley",
     "DAX",
     "Nikkei 225",
     "WEGE3",
@@ -31,9 +31,9 @@
   ],
   "lista_neutros": [
     "Dow Jones Futuros",
-    "Mini Ibovespa Futuros",
-    "S&P 500 Futuros",
     "Hang Seng Futuros",
+    "S&P 500 Futuros",
+    "Mini Ibovespa Futuros",
     "DXY (dolar)",
     "BOVA11",
     "DI Jan/27",
@@ -52,6 +52,6 @@
     "CXSE3",
     "IFNC"
   ],
-  "atualizado": "2026-12-02T14:42:03.059Z",
+  "atualizado": "2026-12-02T14:42:12.575Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 17 | TV fechados fora: 4 | TV ja na carteira: 12."
 }
