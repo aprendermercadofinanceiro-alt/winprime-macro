@@ -21,20 +21,20 @@
     "Petróleo WTI",
     "FTSE 100",
     "Petróleo Brent",
-    "Dow Jones Futuros",
     "DAX",
     "Nikkei 225",
+    "WEGE3",
     "PETR3",
     "PETR4",
     "ABEV3",
     "VALE3"
   ],
   "lista_neutros": [
+    "Dow Jones Futuros",
     "Mini Ibovespa Futuros",
     "S&P 500 Futuros",
     "Hang Seng Futuros",
     "DXY (dolar)",
-    "WEGE3",
     "BOVA11",
     "DI Jan/27",
     "DI Jan/29",
@@ -52,6 +52,6 @@
     "CXSE3",
     "IFNC"
   ],
-  "atualizado": "2026-12-02T14:41:12.545Z",
+  "atualizado": "2026-12-02T14:42:03.059Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 17 | TV fechados fora: 4 | TV ja na carteira: 12."
 }
