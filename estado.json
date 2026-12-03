@@ -21,6 +21,6 @@
   "lista_baixistas": [
     "Petróleo Brent"
   ],
-  "atualizado": "2026-12-03T23:39:12.751Z",
+  "atualizado": "2026-12-03T23:40:12.488Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 3 | TV fechados fora: 30 | TV ja na carteira: 0."
 }
