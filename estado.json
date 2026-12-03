@@ -16,8 +16,8 @@
     "Nasdaq 100 Futuros"
   ],
   "lista_neutros": [
-    "Petróleo WTI",
     "S&P 500 VIX Futuros",
+    "S&P/ASX 200 Futuros",
     "IBEX 35 Futuros",
     "Euro Stoxx 50 Futuros",
     "S&P 500 Futuros",
@@ -25,12 +25,12 @@
     "DAX"
   ],
   "lista_baixistas": [
+    "Petróleo WTI",
     "Petróleo Brent",
-    "S&P/ASX 200 Futuros",
     "Dow Jones Futuros",
     "Hang Seng Futuros",
     "China H (HSCEI)"
   ],
-  "atualizado": "2026-12-03T07:12:13.043Z",
+  "atualizado": "2026-12-03T07:13:12.559Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 2 | TV fechados fora: 24 | TV ja na carteira: 7."
 }
