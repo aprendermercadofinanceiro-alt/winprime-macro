@@ -16,23 +16,23 @@
     "Ouro"
   ],
   "lista_neutros": [
+    "Euro Stoxx 50 Futuros",
     "FTSE 100",
-    "Nasdaq 100 Futuros",
     "DXY (dolar)",
     "DAX"
   ],
   "lista_baixistas": [
-    "Euro Stoxx 50 Futuros",
     "Hang Seng Futuros",
     "S&P 500 VIX Futuros",
     "IBEX 35 Futuros",
     "S&P/ASX 200 Futuros",
+    "Nasdaq 100 Futuros",
     "S&P 500 Futuros",
     "Dow Jones Futuros",
     "Petróleo Brent",
     "Petróleo WTI",
     "Nikkei 225"
   ],
-  "atualizado": "2026-12-03T10:04:12.454Z",
+  "atualizado": "2026-12-03T10:05:13.024Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 2 | TV fechados fora: 22 | TV ja na carteira: 9."
 }
