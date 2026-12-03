@@ -1,9 +1,9 @@
 {
   "estado": 0,
   "aberto": true,
-  "soma": -16,
-  "altistas": 6,
-  "neutros": 8,
+  "soma": -17,
+  "altistas": 5,
+  "neutros": 9,
   "baixistas": 22,
   "total": 36,
   "fechados": 9,
@@ -15,8 +15,7 @@
     "Prata",
     "Ouro",
     "Nasdaq 100 Futuros",
-    "WEGE3",
-    "VALE3"
+    "WEGE3"
   ],
   "lista_neutros": [
     "Morgan Stanley",
@@ -26,6 +25,7 @@
     "DXY (dolar)",
     "DAX",
     "Nikkei 225",
+    "VALE3",
     "DI Jan/27"
   ],
   "lista_baixistas": [
@@ -52,6 +52,6 @@
     "JP Morgan",
     "UBS"
   ],
-  "atualizado": "2026-12-03T17:46:12.428Z",
+  "atualizado": "2026-12-03T17:47:12.796Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 19 | TV fechados fora: 4 | TV ja na carteira: 10."
 }
