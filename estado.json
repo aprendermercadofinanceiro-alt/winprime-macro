@@ -31,12 +31,12 @@
     "Prata",
     "DXY (dolar)",
     "Nikkei 225",
-    "BBDC4",
     "BOVA11",
     "PETR3",
     "PETR4",
     "IFNC",
-    "DI Jan/27"
+    "DI Jan/27",
+    "DI Jan/29"
   ],
   "lista_baixistas": [
     "S&P 500 VIX Futuros",
@@ -46,13 +46,13 @@
     "Petróleo Brent",
     "Petróleo WTI",
     "Morgan Stanley",
+    "BBDC4",
     "BBAS3",
-    "DI Jan/29",
     "DI Jan/31",
     "DI Jan/33",
     "JP Morgan",
     "UBS"
   ],
-  "atualizado": "2026-12-04T16:59:07.550Z",
+  "atualizado": "2026-12-04T17:00:07.536Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 19 | TV fechados fora: 4 | TV ja na carteira: 10."
 }
