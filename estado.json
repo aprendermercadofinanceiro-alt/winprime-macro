@@ -1,9 +1,9 @@
 {
   "estado": 1,
   "aberto": true,
-  "soma": -1,
-  "altistas": 11,
-  "neutros": 14,
+  "soma": -2,
+  "altistas": 10,
+  "neutros": 15,
   "baixistas": 12,
   "total": 37,
   "fechados": 8,
@@ -20,7 +20,6 @@
     "ITUB4",
     "PETR3",
     "ABEV3",
-    "VALE3",
     "IFNC"
   ],
   "lista_neutros": [
@@ -37,6 +36,7 @@
     "BOVA11",
     "BBAS3",
     "PETR4",
+    "VALE3",
     "DI Jan/27"
   ],
   "lista_baixistas": [
@@ -53,6 +53,6 @@
     "DI Jan/31",
     "DI Jan/33"
   ],
-  "atualizado": "2026-12-04T14:42:07.964Z",
+  "atualizado": "2026-12-04T14:43:07.878Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 16 | TV fechados fora: 4 | TV ja na carteira: 13."
 }
