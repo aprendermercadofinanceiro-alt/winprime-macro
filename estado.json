@@ -19,7 +19,7 @@
     "Nikkei 225",
     "WEGE3",
     "ITUB4",
-    "BOVA11",
+    "BBDC4",
     "PETR3",
     "ABEV3",
     "IFNC"
@@ -33,7 +33,7 @@
     "Dow Jones Futuros",
     "Mini Ibovespa Futuros",
     "DXY (dolar)",
-    "BBDC4",
+    "BOVA11",
     "BBAS3",
     "PETR4",
     "VALE3",
@@ -53,6 +53,6 @@
     "DI Jan/31",
     "DI Jan/33"
   ],
-  "atualizado": "2026-12-04T14:44:07.713Z",
+  "atualizado": "2026-12-04T14:45:07.652Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 17 | TV fechados fora: 4 | TV ja na carteira: 12."
 }
