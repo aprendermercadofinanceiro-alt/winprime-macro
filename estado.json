@@ -1,25 +1,25 @@
 {
   "estado": 1,
   "aberto": true,
-  "soma": 1,
+  "soma": -1,
   "altistas": 14,
-  "neutros": 7,
-  "baixistas": 13,
-  "total": 34,
-  "fechados": 15,
+  "neutros": 8,
+  "baixistas": 15,
+  "total": 37,
+  "fechados": 10,
   "tv_somados": 19,
-  "tv_fechados": 5,
-  "tv_duplicados": 9,
+  "tv_fechados": 3,
+  "tv_duplicados": 11,
   "lista_altistas": [
+    "Morgan Stanley",
+    "Nasdaq 100 Futuros",
+    "Petróleo Brent",
+    "Petróleo WTI",
+    "Prata",
+    "Dow Jones Futuros",
+    "S&P 500 Futuros",
     "Euro Stoxx 50 Futuros",
     "S&P 500 VIX Futuros",
-    "Nasdaq 100 Futuros",
-    "S&P 500 Futuros",
-    "Dow Jones Futuros",
-    "Petróleo Brent",
-    "Prata",
-    "Petróleo WTI",
-    "Morgan Stanley",
     "WEGE3",
     "BBAS3",
     "CXSE3",
@@ -27,8 +27,9 @@
     "UBS"
   ],
   "lista_neutros": [
-    "DAX Futuros",
     "Ouro",
+    "Hang Seng Futuros",
+    "DAX Futuros",
     "DXY (dolar)",
     "BBDC4",
     "ABEV3",
@@ -36,9 +37,11 @@
     "DI Jan/27"
   ],
   "lista_baixistas": [
-    "iShares MSCI Brazil Capped",
-    "KOSPI 200 Futuros",
     "Mini S&P 500 VIX Futuros",
+    "S&P/ASX 200 Futuros",
+    "IBEX 35 Futuros",
+    "KOSPI 200 Futuros",
+    "iShares MSCI Brazil Capped",
     "Nikkei 225",
     "ITUB4",
     "IBOV",
@@ -50,6 +53,6 @@
     "DI Jan/33",
     "JP Morgan"
   ],
-  "atualizado": "2026-12-08T20:41:07.220Z",
-  "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 19 | TV fechados fora: 5 | TV ja na carteira: 9."
+  "atualizado": "2026-12-08T20:41:14.340Z",
+  "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 19 | TV fechados fora: 3 | TV ja na carteira: 11."
 }
