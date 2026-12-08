@@ -1,9 +1,9 @@
 {
   "estado": 1,
   "aberto": true,
-  "soma": -4,
-  "altistas": 12,
-  "neutros": 10,
+  "soma": -3,
+  "altistas": 13,
+  "neutros": 9,
   "baixistas": 16,
   "total": 38,
   "fechados": 8,
@@ -13,6 +13,7 @@
   "lista_altistas": [
     "S&P 500 VIX Futuros",
     "Nasdaq 100 Futuros",
+    "S&P 500 Futuros",
     "Dow Jones Futuros",
     "Petróleo Brent",
     "Prata",
@@ -28,7 +29,6 @@
     "Euro Stoxx 50 Futuros",
     "Hang Seng Futuros",
     "DAX Futuros",
-    "S&P 500 Futuros",
     "Ouro",
     "DXY (dolar)",
     "WEGE3",
@@ -54,6 +54,6 @@
     "DI Jan/33",
     "JP Morgan"
   ],
-  "atualizado": "2026-12-08T18:36:41.677Z",
+  "atualizado": "2026-12-08T18:37:41.761Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 18 | TV fechados fora: 3 | TV ja na carteira: 12."
 }
