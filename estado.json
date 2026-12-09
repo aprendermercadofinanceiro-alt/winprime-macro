@@ -14,7 +14,7 @@
     "Prata",
     "Petróleo WTI",
     "Euro Stoxx 50 Futuros",
-    "FTSE 100",
+    "Ouro",
     "DAX",
     "Nikkei 225",
     "BBDC4",
@@ -27,8 +27,8 @@
   "lista_neutros": [
     "Ibovespa",
     "Mini Ibovespa Futuros",
+    "FTSE 100",
     "Petróleo Brent",
-    "Ouro",
     "Hang Seng Futuros",
     "S&P 500 Futuros",
     "IBEX 35 Futuros",
@@ -50,6 +50,6 @@
     "CXSE3",
     "VALE3"
   ],
-  "atualizado": "2026-12-09T14:28:39.623Z",
+  "atualizado": "2026-12-09T14:29:39.630Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 17 | TV fechados fora: 6 | TV ja na carteira: 10."
 }
