@@ -6,7 +6,7 @@
   "neutros": 10,
   "baixistas": 6,
   "total": 21,
-  "fechados": 27,
+  "fechados": 25,
   "tv_somados": 6,
   "tv_fechados": 18,
   "tv_duplicados": 9,
@@ -37,6 +37,6 @@
     "Nasdaq 100 Futuros",
     "KOSPI 200 Futuros"
   ],
-  "atualizado": "2026-12-09T12:59:39.630Z",
+  "atualizado": "2026-12-09T13:00:39.644Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 6 | TV fechados fora: 18 | TV ja na carteira: 9."
 }
