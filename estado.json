@@ -14,12 +14,12 @@
     "Prata",
     "iShares MSCI Brazil Capped",
     "Ibovespa",
+    "Nasdaq 100 Futuros",
     "Mini Ibovespa Futuros",
     "Euro Stoxx 50 Futuros",
     "S&P 500 VIX Futuros",
     "Mini S&P 500 VIX Futuros",
     "Nikkei 225",
-    "BBDC4",
     "BOVA11",
     "PETR3",
     "PETR4",
@@ -34,7 +34,6 @@
     "Ouro",
     "Petróleo WTI",
     "Morgan Stanley",
-    "Nasdaq 100 Futuros",
     "S&P 500 Futuros",
     "Hang Seng Futuros",
     "Dow Jones Futuros",
@@ -42,6 +41,7 @@
     "DAX Futuros",
     "DXY (dolar)",
     "ITUB4",
+    "BBDC4",
     "DI Jan/27"
   ],
   "lista_baixistas": [
@@ -54,6 +54,6 @@
     "CXSE3",
     "VALE3"
   ],
-  "atualizado": "2026-12-09T18:41:40.812Z",
+  "atualizado": "2026-12-09T18:42:40.867Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 18 | TV fechados fora: 3 | TV ja na carteira: 12."
 }
