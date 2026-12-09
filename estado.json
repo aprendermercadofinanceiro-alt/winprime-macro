@@ -1,10 +1,10 @@
 {
   "estado": 1,
   "aberto": true,
-  "soma": 1,
+  "soma": 0,
   "altistas": 9,
-  "neutros": 17,
-  "baixistas": 8,
+  "neutros": 16,
+  "baixistas": 9,
   "total": 34,
   "fechados": 13,
   "tv_somados": 17,
@@ -34,7 +34,6 @@
     "WEGE3",
     "ITUB4",
     "BOVA11",
-    "BBAS3",
     "CXSE3",
     "VALE3",
     "IFNC",
@@ -48,8 +47,9 @@
     "Nasdaq 100 Futuros",
     "KOSPI 200 Futuros",
     "BBDC4",
+    "BBAS3",
     "ABEV3"
   ],
-  "atualizado": "2026-12-09T13:38:40.844Z",
+  "atualizado": "2026-12-09T13:39:40.987Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 17 | TV fechados fora: 6 | TV ja na carteira: 10."
 }
