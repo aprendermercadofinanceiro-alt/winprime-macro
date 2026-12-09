@@ -50,6 +50,6 @@
     "BBAS3",
     "ABEV3"
   ],
-  "atualizado": "2026-12-09T13:54:39.624Z",
+  "atualizado": "2026-12-09T13:55:39.668Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 17 | TV fechados fora: 6 | TV ja na carteira: 10."
 }
