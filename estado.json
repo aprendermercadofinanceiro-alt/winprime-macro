@@ -37,22 +37,22 @@
     "Hang Seng Futuros",
     "S&P 500 Futuros",
     "IBEX 35 Futuros",
+    "Dow Jones Futuros",
     "Nasdaq 100 Futuros",
     "DXY (dolar)",
     "ITUB4",
-    "VALE3",
     "IFNC",
     "DI Jan/27"
   ],
   "lista_baixistas": [
-    "Dow Jones Futuros",
     "S&P/ASX 200 Futuros",
     "KOSPI 200 Futuros",
     "WEGE3",
     "BBAS3",
     "ABEV3",
-    "CXSE3"
+    "CXSE3",
+    "VALE3"
   ],
-  "atualizado": "2026-12-09T14:40:53.084Z",
+  "atualizado": "2026-12-09T14:41:40.844Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 17 | TV fechados fora: 4 | TV ja na carteira: 12."
 }
