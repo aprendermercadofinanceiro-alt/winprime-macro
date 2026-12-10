@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WINPRIME CAPITAL — Scanner Quantitativo Macro 3D</title>
+<title>HORIZONTRADE CAPITAL — Scanner Quantitativo Macro 3D</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -151,7 +151,7 @@
 <div class="wrap">
 
   <header>
-    <div class="logo">WINPRIME CAPITAL<small>SCANNER QUANTITATIVO MACRO · 3D</small></div>
+    <div class="logo">HORIZONTRADE CAPITAL<small>SCANNER QUANTITATIVO MACRO · 3D</small></div>
     <div class="hstats">
       <div class="hstat"><b id="win">187.490</b><span>WIN <em id="winch" style="color:var(--red);font-style:normal">-0,22%</em></span></div>
       <div class="hstat"><b>191.480 / 187.215</b><span>Máx / Mín</span></div>
@@ -165,7 +165,7 @@
     <!-- ESQUERDA: 3D + níveis -->
     <div class="card">
       <span class="corner c-tl"></span><span class="corner c-br"></span>
-      <div class="card-h"><div class="t">SENTIMENTO MACRO GLOBAL</div><div class="badge">MODELO WINPRIME</div></div>
+      <div class="card-h"><div class="t">SENTIMENTO MACRO GLOBAL</div><div class="badge">MODELO HORIZONTRADE</div></div>
       <div class="stage">
         <div id="globe"></div>
       </div>
@@ -301,7 +301,7 @@
       </div>
     </div>
   </div>
-  <div class="foot">WINPRIME CAPITAL · Scanner Quantitativo Macro — protótipo 3D (v1) · dados de exemplo das telas enviadas</div>
+  <div class="foot">HORIZONTRADE CAPITAL · Scanner Quantitativo Macro — protótipo 3D (v1) · dados de exemplo das telas enviadas</div>
 </div>
 
 <script>
@@ -386,7 +386,7 @@ function renderAnalise(){
   h+='<div class="an-row"><span class="k">vs VWAP diária ('+LEVELS.vwap+')</span><span class="v">'+sinalPts(gvw)+'</span></div>';
   h+='<div class="an-row"><span class="k">vs Milhar ativa ('+LEVELS.milharAtiva+')</span><span class="v">'+sinalPts(gma)+'</span></div>';
   h+='<div class="an-row"><span class="k">Suporte / Resistência (milhar)</span><span class="v">'+LEVELS.suporte+' / '+LEVELS.resistencia+'</span></div>';
-  h+='<div class="an-cav"><b>Projeção, não garantia.</b> O número em destaque é o gap atual do WIN em relação ao ajuste — muda até a abertura conforme o mercado externo. O viés vem do placar macro ao vivo. Conteúdo educacional do modelo WINPRIME; não é recomendação de compra ou venda.</div>';
+  h+='<div class="an-cav"><b>Projeção, não garantia.</b> O número em destaque é o gap atual do WIN em relação ao ajuste — muda até a abertura conforme o mercado externo. O viés vem do placar macro ao vivo. Conteúdo educacional do modelo HORIZONTRADE; não é recomendação de compra ou venda.</div>';
   box.innerHTML=h;
 }
 renderAnalise();
@@ -445,7 +445,7 @@ document.getElementById("vToggle").onclick=function(){ vozAtiva=!vozAtiva; this.
 document.getElementById("vMode").onclick=function(){ falarSempre=!falarSempre; this.textContent=falarSempre?"🗣 toda leitura":"🗣 só quando muda"; };
 document.getElementById("vRep").onclick=function(){ vozOn=true; if(window.__ULTD) falar(fraseMacro(window.__ULTD)); };
 
-/* ============ MACRO GLOBAL AO VIVO (liga no estado.json do leitor WINPRIME) ============ */
+/* ============ MACRO GLOBAL AO VIVO (liga no estado.json do leitor HORIZONTRADE) ============ */
 var MAP_EST = {
   2:{w:"MERCADO ALTISTA",  s:"Tendência de alta · sinal de COMPRA",             sig:"COMPRA"},
   1:{w:"MERCADO LATERAL",  s:"Descorrelacionado · sem definição de tendência", sig:"LATERAL"},
