@@ -24,6 +24,6 @@
     "Dow Jones Futuros",
     "DXY (dolar)"
   ],
-  "atualizado": "2026-12-10T23:03:38.943Z",
+  "atualizado": "2026-12-10T23:04:38.932Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 0 | TV fechados fora: 0 | TV ja na carteira: 0."
 }
