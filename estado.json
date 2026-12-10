@@ -24,6 +24,6 @@
     "Dow Jones Futuros",
     "Prata"
   ],
-  "atualizado": "2026-12-10T21:51:38.904Z",
+  "atualizado": "2026-12-10T21:52:38.899Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 0 | TV fechados fora: 0 | TV ja na carteira: 0."
 }
