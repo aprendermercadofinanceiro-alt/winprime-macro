@@ -1,4 +1,4 @@
-# WINPRIME Macro
+# HORIZONTRADE Macro
 
 ## Calendário Econômico 3 Estrelas (painel interno)
 
