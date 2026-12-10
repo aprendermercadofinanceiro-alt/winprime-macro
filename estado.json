@@ -29,6 +29,6 @@
     "Topix 100",
     "Nikkei 225 Futuros"
   ],
-  "atualizado": "2026-12-10T00:10:40.901Z",
+  "atualizado": "2026-12-10T00:11:40.740Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 1 | TV fechados fora: 26 | TV ja na carteira: 6."
 }
