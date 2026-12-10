@@ -1,4 +1,4 @@
-/* WINPRIME - Motor do Placar Macro (versao GitHub Actions: roda uma vez e sai)
+/* HORIZONTRADE - Motor do Placar Macro (versao GitHub Actions: roda uma vez e sai)
  * Le os ~25 ativos, aplica a regra +/-0,30% (VIX e DXY invertidos),
  * decide POSITIVO/NEUTRO/NEGATIVO e grava estado.json.
  * Roda so dentro de 08:50-17:55 (America/Sao_Paulo, seg-sex); fora disso
