@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         WINPRIME - Leitor de Sentimento (Investing + Universo TradingView)
+// @name         HORIZONTRADE - Leitor de Sentimento (Investing + Universo TradingView)
 // @namespace    winprime
-// @version      3.0
+// @version      3.1
 // @description  Le a SUA carteira no Investing (so ativos abertos) + o universo macro do TradingView (indices globais, brasileiros, DIs de juros e gringos) a cada 30s. Regra estrita +/-0,30%; VIX, DXY e DIs invertidos; conta so o que esta com mercado ABERTO (status do proprio TradingView); veredito por proporcao (descorrelacionado quando ~metade/metade). Publica no painel dos alunos. Partida blindada: nunca trava.
 // @match        https://br.investing.com/portfolio/*
 // @match        https://www.investing.com/portfolio/*
@@ -38,14 +38,14 @@
     }
     const box = document.createElement("div");
     box.style.cssText = "position:fixed;top:12px;right:12px;z-index:2147483000;background:#0f130c;color:#f2f2ec;font:12px Arial;padding:10px 12px;border-radius:10px;border:1px solid #2a3222;box-shadow:0 6px 24px rgba(0,0,0,.4)";
-    box.innerHTML = "<b style='color:#b7e08c'>WINPRIME · DXY</b><br><small>lendo…</small>";
+    box.innerHTML = "<b style='color:#b7e08c'>HORIZONTRADE · DXY</b><br><small>lendo…</small>";
     document.body.appendChild(box);
     function ciclo() {
       try {
         const v = lerDXY();
-        if (v === null) { box.innerHTML = "<b style='color:#b7e08c'>WINPRIME · DXY</b><br><small>lendo…</small>"; return; }
+        if (v === null) { box.innerHTML = "<b style='color:#b7e08c'>HORIZONTRADE · DXY</b><br><small>lendo…</small>"; return; }
         GM_setValue("winprime_dxy", JSON.stringify({ v: v, ts: Date.now() }));
-        box.innerHTML = "<b style='color:#b7e08c'>WINPRIME · DXY</b><br>" +
+        box.innerHTML = "<b style='color:#b7e08c'>HORIZONTRADE · DXY</b><br>" +
           "<span style='font-size:17px;font-weight:800'>" + (v >= 0 ? "+" : "") + v.toFixed(2) + "%</span><br>" +
           "<small style='color:#9fb08f'>enviado ao placar · " + new Date().toLocaleTimeString("pt-BR") + "</small>";
       } catch (e) {}
@@ -241,7 +241,7 @@
       tv_somados: ativos._tvAdd || 0, tv_fechados: ativos._tvFechados || 0, tv_duplicados: ativos._tvDup || 0,
       lista_altistas: alt, lista_neutros: neu, lista_baixistas: bai,
       atualizado: new Date().toISOString(),
-      obs: "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: " + (ativos._tvAdd || 0) + " | TV fechados fora: " + (ativos._tvFechados || 0) + " | TV ja na carteira: " + (ativos._tvDup || 0) + "."
+      obs: "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: " + (ativos._tvAdd || 0) + " | TV fechados fora: " + (ativos._tvFechados || 0) + " | TV ja na carteira: " + (ativos._tvDup || 0) + "."
     };
   }
 
@@ -275,7 +275,7 @@
 
   const box = document.createElement("div");
   box.style.cssText = "position:fixed;top:12px;right:12px;z-index:2147483000;background:#0f130c;color:#f2f2ec;font:13px Arial;padding:12px 14px;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.4);min-width:250px;border:1px solid #2a3222";
-  box.innerHTML = "<b style='color:#b7e08c'>WINPRIME</b><br><small>iniciando…</small>";
+  box.innerHTML = "<b style='color:#b7e08c'>HORIZONTRADE</b><br><small>iniciando…</small>";
   document.body.appendChild(box);
 
   function pintar(p, res, dxy) {
@@ -289,7 +289,7 @@
     if (!dxy) dxyLinha = "<span style='color:#e0a03a'>DXY: abra a aba do TradingView</span>";
     else if (dxy.velho) dxyLinha = "<span style='color:#e0a03a'>DXY desatualizado (reabra o TradingView)</span>";
     else dxyLinha = "<span style='color:#9fb08f'>DXY: " + (dxy.v >= 0 ? "+" : "") + dxy.v.toFixed(2) + "%</span>";
-    box.innerHTML = "<b style='color:#b7e08c'>WINPRIME · Placar</b><br>" +
+    box.innerHTML = "<b style='color:#b7e08c'>HORIZONTRADE · Placar</b><br>" +
       "<span style='font-size:20px;font-weight:800;color:" + cor + "'>" + rot + "</span><br>" +
       "<span style='color:#69c47a'>" + p.altistas + " alt</span> · " +
       "<span style='color:#cfcb92'>" + p.neutros + " neu</span> · " +
@@ -304,13 +304,13 @@
       try { box.setAttribute("data-wp-ciclo", String((+box.getAttribute("data-wp-ciclo") || 0) + 1)); } catch (_) {}
       await fetchTV();
       const ativos = lerCarteira();
-      if (!ativos.length) { box.innerHTML = "<b style='color:#b7e08c'>WINPRIME</b><br><small>aguardando a carteira carregar…</small>"; return; }
+      if (!ativos.length) { box.innerHTML = "<b style='color:#b7e08c'>HORIZONTRADE</b><br><small>aguardando a carteira carregar…</small>"; return; }
       const p = computar(ativos);
       let res = { ok: false, status: 0 };
       try { res = await publicar(p); } catch (e) {}
       pintar(p, res, ativos._dxy);
     } catch (e) {
-      try { box.innerHTML = "<b style='color:#b7e08c'>WINPRIME</b><br><small>reprocessando… (" + (e && e.message ? e.message : "erro") + ")</small>"; } catch (_) {}
+      try { box.innerHTML = "<b style='color:#b7e08c'>HORIZONTRADE</b><br><small>reprocessando… (" + (e && e.message ? e.message : "erro") + ")</small>"; } catch (_) {}
     }
   }
 
@@ -327,7 +327,7 @@
     w.style.cssText = "position:fixed;inset:0;z-index:2147483647;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;font-family:Arial";
     w.innerHTML =
       "<div style='background:#0f130c;color:#f2f2ec;padding:26px;border-radius:14px;max-width:440px;width:90%;border:1px solid #2a3222;box-shadow:0 12px 48px rgba(0,0,0,.6)'>" +
-        "<div style='color:#b7e08c;font-weight:800;font-size:19px;margin-bottom:8px'>WINPRIME · Leitor de Sentimento</div>" +
+        "<div style='color:#b7e08c;font-weight:800;font-size:19px;margin-bottom:8px'>HORIZONTRADE · Leitor de Sentimento</div>" +
         "<div style='font-size:13px;color:#cfd6c6;margin-bottom:14px;line-height:1.5'>Cole abaixo o seu <b>token do GitHub</b> (github_pat_...). Fica salvo <b>somente no seu navegador</b>.</div>" +
         "<input id='winprime-token-input' type='password' placeholder='github_pat_...' style='width:100%;padding:11px;border-radius:8px;border:1px solid #3a4531;background:#151a10;color:#fff;font-size:13px;box-sizing:border-box'>" +
         "<button id='winprime-token-save' style='margin-top:14px;width:100%;padding:11px;border:0;border-radius:8px;background:#8FD35A;color:#0f130c;font-weight:800;font-size:14px;cursor:pointer'>Salvar e ativar</button>" +
