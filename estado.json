@@ -1,19 +1,18 @@
 {
   "estado": 0,
   "aberto": true,
-  "soma": -13,
-  "altistas": 1,
-  "neutros": 2,
+  "soma": -14,
+  "altistas": 0,
+  "neutros": 3,
   "baixistas": 14,
   "total": 17,
   "fechados": 6,
   "tv_somados": 0,
   "tv_fechados": 0,
   "tv_duplicados": 0,
-  "lista_altistas": [
-    "Petróleo Brent"
-  ],
+  "lista_altistas": [],
   "lista_neutros": [
+    "Petróleo Brent",
     "DAX Futuros",
     "Petróleo WTI"
   ],
@@ -33,6 +32,6 @@
     "Morgan Stanley",
     "Prata"
   ],
-  "atualizado": "2026-12-10T18:07:38.919Z",
+  "atualizado": "2026-12-10T18:08:38.888Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 0 | TV fechados fora: 0 | TV ja na carteira: 0."
 }
