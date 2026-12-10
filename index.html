@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WINPRIME — Painel Macro (Sentimento de Mercado)</title>
+<title>HORIZONTRADE — Painel Macro (Sentimento de Mercado)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -52,7 +52,7 @@
 
 <div class="app">
   <div class="topbar">
-    <div class="brand">WINPRIME<small>ÁREA DO ALUNO · PAINEL MACRO</small></div>
+    <div class="brand">HORIZONTRADE<small>ÁREA DO ALUNO · PAINEL MACRO</small></div>
     <div class="clock" id="clock">—</div>
   </div>
   <div class="panel">
@@ -85,7 +85,7 @@
       </div>
     </div>
   </div>
-  <div class="foot">Atualiza automaticamente no pré-abertura e pregão · leitura calculada pelo WINPRIME</div>
+  <div class="foot">Atualiza automaticamente no pré-abertura e pregão · leitura calculada pelo HORIZONTRADE</div>
 </div>
 <script>
 var ESTADO_URL = "https://raw.githubusercontent.com/aprendermercadofinanceiro-alt/winprime-macro/main/estado.json";
@@ -218,7 +218,7 @@ function setStatus(t, err){ var s=document.getElementById("status"); s.textConte
 function iniciar(){
   if(rodando) return; rodando=true;
   document.getElementById("btnStart").textContent="● Monitorando";
-  falar("Painel macro WINPRIME iniciado.");
+  falar("Painel macro HORIZONTRADE iniciado.");
   consultar(); timer=timerBackground(consultar, INTERVALO_MS);
 }
 document.getElementById("btnStart").onclick=iniciar;
@@ -315,7 +315,7 @@ body.fechado::after{content:"";position:fixed;inset:0;border:5px solid #e0b64d;p
 </script>
 
 <script>
-/* AUTO-START WINPRIME: inicia a contagem sozinho e reativa se parar (nao pode parar) */
+/* AUTO-START HORIZONTRADE: inicia a contagem sozinho e reativa se parar (nao pode parar) */
 (function(){
   function precisaIniciar(){ var b=document.getElementById("btnStart"); return b && /Iniciar/i.test(b.textContent||""); }
   function auto(){ try{ if(precisaIniciar()){ document.getElementById("btnStart").click(); } }catch(e){} }
