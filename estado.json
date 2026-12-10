@@ -1,11 +1,11 @@
 {
   "estado": 0,
   "aberto": true,
-  "soma": -6,
+  "soma": -5,
   "altistas": 4,
   "neutros": 5,
-  "baixistas": 10,
-  "total": 19,
+  "baixistas": 9,
+  "total": 18,
   "fechados": 4,
   "tv_somados": 0,
   "tv_fechados": 0,
@@ -17,24 +17,23 @@
     "KOSPI 200 Futuros"
   ],
   "lista_neutros": [
+    "Ouro",
     "Morgan Stanley",
     "S&P/ASX 200 Futuros",
     "Hang Seng Futuros",
-    "FTSE 100",
     "Nasdaq 100 Futuros"
   ],
   "lista_baixistas": [
     "iShares MSCI Brazil Capped",
-    "Ouro",
+    "FTSE 100",
     "Prata",
     "Euro Stoxx 50 Futuros",
     "IBEX 35 Futuros",
     "S&P 500 Futuros",
     "Dow Jones Futuros",
     "Ibovespa",
-    "Mini Ibovespa Futuros",
-    "DXY (dolar)"
+    "Mini Ibovespa Futuros"
   ],
-  "atualizado": "2026-12-10T14:45:38.928Z",
+  "atualizado": "2026-12-10T14:46:38.897Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 0 | TV fechados fora: 0 | TV ja na carteira: 0."
 }
