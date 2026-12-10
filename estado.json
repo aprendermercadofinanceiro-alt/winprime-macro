@@ -7,9 +7,9 @@
   "baixistas": 6,
   "total": 17,
   "fechados": 31,
-  "tv_somados": 1,
+  "tv_somados": 2,
   "tv_fechados": 22,
-  "tv_duplicados": 10,
+  "tv_duplicados": 9,
   "lista_altistas": [
     "KOSPI 200 Futuros",
     "Petróleo Brent",
@@ -18,9 +18,9 @@
   "lista_neutros": [
     "Hang Seng Futuros",
     "S&P 500 VIX Futuros",
-    "DAX Futuros",
     "S&P/ASX 200 Futuros",
     "FTSE 100",
+    "Prata",
     "Ouro",
     "Petróleo WTI",
     "DXY (dolar)"
@@ -31,8 +31,8 @@
     "Nasdaq 100 Futuros",
     "S&P 500 Futuros",
     "Dow Jones Futuros",
-    "Prata"
+    "DAX"
   ],
-  "atualizado": "2026-12-10T11:29:38.854Z",
-  "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 1 | TV fechados fora: 22 | TV ja na carteira: 10."
+  "atualizado": "2026-12-10T11:30:38.876Z",
+  "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 2 | TV fechados fora: 22 | TV ja na carteira: 9."
 }
