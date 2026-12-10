@@ -1,11 +1,11 @@
 {
   "estado": 0,
   "aberto": true,
-  "soma": -11,
+  "soma": -12,
   "altistas": 1,
   "neutros": 2,
-  "baixistas": 12,
-  "total": 15,
+  "baixistas": 13,
+  "total": 16,
   "fechados": 8,
   "tv_somados": 0,
   "tv_fechados": 0,
@@ -29,8 +29,9 @@
     "Dow Jones Futuros",
     "iShares MSCI Brazil Capped",
     "Morgan Stanley",
-    "Prata"
+    "Prata",
+    "DXY (dolar)"
   ],
-  "atualizado": "2026-12-10T19:03:38.903Z",
+  "atualizado": "2026-12-10T19:04:38.958Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 0 | TV fechados fora: 0 | TV ja na carteira: 0."
 }
