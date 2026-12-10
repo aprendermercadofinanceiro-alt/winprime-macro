@@ -1,4 +1,4 @@
-# SPEC — Placar Macro WINPRIME (v2)
+# SPEC — Placar Macro HORIZONTRADE (v2)
 
 Documento-mestre da metodologia do placar. Fonte única de verdade.
 Última revisão: 2026-09-11.
@@ -52,7 +52,7 @@ Campos extras opcionais: soma, score, regime, dxy.
 
 ## 9. Fonte única (sem conflito)
 O leitor v2 é o único gravador. Devem ser desligados:
-- userscript WINPRIME (Tampermonkey);
+- userscript HORIZONTRADE (Tampermonkey);
 - workflow GitHub Actions .github/workflows/placar.yml.
 
 ## 10. Premissas assumidas (revisar quando quiser)
