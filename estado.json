@@ -3,9 +3,9 @@
   "aberto": true,
   "soma": -5,
   "altistas": 3,
-  "neutros": 4,
+  "neutros": 5,
   "baixistas": 8,
-  "total": 15,
+  "total": 16,
   "fechados": 9,
   "tv_somados": 0,
   "tv_fechados": 0,
@@ -17,6 +17,7 @@
   ],
   "lista_neutros": [
     "Hang Seng Futuros",
+    "DAX Futuros",
     "FTSE 100",
     "Ouro",
     "DXY (dolar)"
@@ -31,6 +32,6 @@
     "Dow Jones Futuros",
     "Prata"
   ],
-  "atualizado": "2026-12-10T12:00:38.861Z",
+  "atualizado": "2026-12-10T12:00:46.552Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (WINPRIME). TV somados: 0 | TV fechados fora: 0 | TV ja na carteira: 0."
 }
