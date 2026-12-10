@@ -32,6 +32,6 @@
     "Dow Jones Futuros",
     "Nasdaq 100 Futuros"
   ],
-  "atualizado": "2026-12-10T13:07:38.894Z",
+  "atualizado": "2026-12-10T13:08:38.912Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 0 | TV fechados fora: 0 | TV ja na carteira: 0."
 }
