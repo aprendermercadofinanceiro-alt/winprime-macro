@@ -43,6 +43,6 @@
     "PETR3",
     "PETR4"
   ],
-  "atualizado": "2026-12-11T23:36:37.624Z",
+  "atualizado": "2026-12-11T23:37:37.598Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 26 | TV fechados fora: 7 | TV ja na carteira: 0."
 }
