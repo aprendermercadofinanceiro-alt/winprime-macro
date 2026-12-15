@@ -3,9 +3,9 @@
   "aberto": true,
   "soma": 5,
   "altistas": 13,
-  "neutros": 10,
+  "neutros": 9,
   "baixistas": 8,
-  "total": 31,
+  "total": 30,
   "fechados": 3,
   "tv_somados": 30,
   "tv_fechados": 3,
@@ -26,7 +26,6 @@
     "DI Jan/33"
   ],
   "lista_neutros": [
-    "DXY (dolar)",
     "Hang Seng",
     "Nikkei 225",
     "WEGE3",
@@ -47,6 +46,6 @@
     "UBS",
     "EWZ"
   ],
-  "atualizado": "2026-12-15T15:12:42.443Z",
+  "atualizado": "2026-12-15T15:13:42.398Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 30 | TV fechados fora: 3 | TV ja na carteira: 0."
 }
