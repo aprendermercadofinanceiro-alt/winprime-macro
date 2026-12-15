@@ -1,10 +1,10 @@
 {
   "estado": 1,
   "aberto": true,
-  "soma": -2,
+  "soma": -1,
   "altistas": 9,
-  "neutros": 11,
-  "baixistas": 11,
+  "neutros": 12,
+  "baixistas": 10,
   "total": 31,
   "fechados": 3,
   "tv_somados": 30,
@@ -22,6 +22,7 @@
     "Morgan Stanley"
   ],
   "lista_neutros": [
+    "DXY (dolar)",
     "Dow Jones",
     "IBEX 35",
     "Hang Seng",
@@ -35,7 +36,6 @@
     "UBS"
   ],
   "lista_baixistas": [
-    "DXY (dolar)",
     "ITUB4",
     "BBDC4",
     "IBOV",
@@ -47,6 +47,6 @@
     "JP Morgan",
     "EWZ"
   ],
-  "atualizado": "2026-12-15T00:44:42.414Z",
+  "atualizado": "2026-12-15T00:45:42.414Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 30 | TV fechados fora: 3 | TV ja na carteira: 0."
 }
