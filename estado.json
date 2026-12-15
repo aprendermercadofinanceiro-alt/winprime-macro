@@ -46,6 +46,6 @@
     "UBS",
     "EWZ"
   ],
-  "atualizado": "2026-12-15T16:08:42.399Z",
+  "atualizado": "2026-12-15T16:09:42.424Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 30 | TV fechados fora: 3 | TV ja na carteira: 0."
 }
