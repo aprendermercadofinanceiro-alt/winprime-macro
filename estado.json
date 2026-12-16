@@ -3,18 +3,18 @@
   "aberto": true,
   "soma": 6,
   "altistas": 13,
-  "neutros": 7,
+  "neutros": 6,
   "baixistas": 7,
-  "total": 27,
-  "fechados": 7,
-  "tv_somados": 26,
-  "tv_fechados": 7,
+  "total": 26,
+  "fechados": 8,
+  "tv_somados": 25,
+  "tv_fechados": 8,
   "tv_duplicados": 0,
   "lista_altistas": [
     "Nasdaq",
     "S&P 500",
-    "VIX",
     "Nikkei 225",
+    "WEGE3",
     "ITUB4",
     "BBDC4",
     "IBOV",
@@ -27,7 +27,6 @@
   ],
   "lista_neutros": [
     "Dow Jones",
-    "WEGE3",
     "ABEV3",
     "DI Jan/27",
     "DI Jan/29",
@@ -43,6 +42,6 @@
     "FTSE 100",
     "VALE3"
   ],
-  "atualizado": "2026-12-16T14:25:39.645Z",
-  "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 26 | TV fechados fora: 7 | TV ja na carteira: 0."
+  "atualizado": "2026-12-16T14:26:39.603Z",
+  "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 25 | TV fechados fora: 8 | TV ja na carteira: 0."
 }
