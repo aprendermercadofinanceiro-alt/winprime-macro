@@ -47,6 +47,6 @@
     "VALE3",
     "UBS"
   ],
-  "atualizado": "2026-12-16T18:44:38.417Z",
+  "atualizado": "2026-12-16T18:45:38.468Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 30 | TV fechados fora: 3 | TV ja na carteira: 0."
 }
