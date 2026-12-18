@@ -27,6 +27,6 @@
     "Nasdaq",
     "VIX"
   ],
-  "atualizado": "2026-12-18T12:32:05.392Z",
+  "atualizado": "2026-12-18T12:33:05.395Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 10 | TV fechados fora: 23 | TV ja na carteira: 0."
 }
