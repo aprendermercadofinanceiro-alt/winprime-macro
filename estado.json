@@ -15,6 +15,6 @@
   "lista_baixistas": [
     "DXY (dolar)"
   ],
-  "atualizado": "2026-12-19T03:37:05.431Z",
+  "atualizado": "2026-12-19T03:38:05.407Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 0 | TV fechados fora: 33 | TV ja na carteira: 0."
 }
