@@ -1,9 +1,9 @@
 {
   "estado": 2,
   "aberto": true,
-  "soma": 5,
-  "altistas": 5,
-  "neutros": 6,
+  "soma": 6,
+  "altistas": 6,
+  "neutros": 5,
   "baixistas": 0,
   "total": 11,
   "fechados": 23,
@@ -11,6 +11,7 @@
   "tv_fechados": 23,
   "tv_duplicados": 0,
   "lista_altistas": [
+    "DXY (dolar)",
     "China H (HSCEI)",
     "Hang Seng",
     "Nikkei 225",
@@ -18,7 +19,6 @@
     "KOSPI 200"
   ],
   "lista_neutros": [
-    "DXY (dolar)",
     "Nasdaq",
     "S&P 500",
     "Dow Jones",
@@ -26,6 +26,6 @@
     "Euro Stoxx 50"
   ],
   "lista_baixistas": [],
-  "atualizado": "2026-12-21T10:53:05.396Z",
+  "atualizado": "2026-12-21T10:54:05.409Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 10 | TV fechados fora: 23 | TV ja na carteira: 0."
 }
