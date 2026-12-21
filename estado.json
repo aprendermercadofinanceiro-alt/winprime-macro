@@ -26,6 +26,6 @@
     "Euro Stoxx 50"
   ],
   "lista_baixistas": [],
-  "atualizado": "2026-12-21T07:12:05.423Z",
+  "atualizado": "2026-12-21T07:13:05.402Z",
   "obs": "So ativos ABERTOS (Investing relogio verde + TradingView status market). Regra +/-0,30% simetrica; VIX/DXY/DIs invertidos; 1 voto por ativo. Veredito por proporcao (descorrelacionado quando ~metade/metade). Carteira Investing + universo TradingView (HORIZONTRADE). TV somados: 10 | TV fechados fora: 23 | TV ja na carteira: 0."
 }
